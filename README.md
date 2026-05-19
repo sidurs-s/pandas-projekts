@@ -1,8 +1,8 @@
-# Pandas bibliotēkas demonstrācija — Akciju cenu analīze
+# Pandas bibliotēkas demonstrācija - Akciju cenu analīze
 
 ## Bibliotēkas izvēles pamatojums
 
-Es izvēlējos **pandas** bibliotēku, jo tā ir viena no populārākajām Python bibliotēkām datu analīzē. Īpaši finanšu jomā — bankās, investīciju uzņēmumos un datu analītiķu ikdienas darbā pandas tiek izmantota katru dienu.
+Es izvēlējos **pandas** bibliotēku, jo tā ir viena no populārākajām Python bibliotēkām datu analīzē. Īpaši finanšu jomā - bankās, investīciju uzņēmumos un datu analītiķu ikdienas darbā pandas tiek izmantota katru dienu.
 
 Mans mērķis nākotnē ir strādāt ar finanšu datiem un statistiku, tāpēc šī bibliotēka man šķita visnoderīgākā un interesantākā.
 
